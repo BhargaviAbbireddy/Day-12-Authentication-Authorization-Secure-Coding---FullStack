@@ -1,0 +1,19 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases & environment secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Packaged archives & deliverable Word documents
+*.zip
+*.docx
