@@ -34,3 +34,9 @@ python -m venv .venv
 # Run dependency vulnerability audit
 .\.venv\Scripts\python.exe -m pip_audit
 ```
+
+## Author
+
+- **Name:** bhargavi abbireddy
+- **Email:** nbhargaviabbireddy@gmail.com
+
